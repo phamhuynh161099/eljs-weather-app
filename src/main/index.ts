@@ -89,7 +89,7 @@ app.whenReady().then(() => {
         percent: await powerMonitor.getSystemIdleTime()
       }
       const systemInfo = await powerMonitor.getSystemIdleState(1)
-      const batteryLevel = 85
+      // const batteryLevel = 85
 
       console.log('>>battery', battery, systemInfo)
 
